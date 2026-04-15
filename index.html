@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="card-flip">
+    <div class="container">
+      <section class="left-side">
+        <div class="card-inner">
+          <div class="card-front">
+            <div class="upper-card">
+              <div class="card-chip"></div>
+              <div class="card-logo">Visa</div>
+            </div>
+            <div class="card-number" id="card-number-display">
+              •••• •••• •••• ••••
+            </div>
+            <div class="card-info">
+              <div class="card-holder">
+                <span>Card Holder</span>
+                <div id="card-name-display">FULL NAME</div>
+              </div>
+              <div class="card-expiry">
+                <span>Expires</span>
+                <div id="card-expiry-display">MM/YY</div>
+              </div>
+            </div>
+          </div>
+          <div class="card-back">
+            <div class="card-magnetic-stripe"></div>
+            <div class="card-cvv-section">
+              <span>CVV</span>
+              <div class="card-cvv-box" id="card-cvv-display">•••</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="right-side">
+        <section class="payment-form">
+          <header>
+            <h1>Secure Payment Details</h1>
+            <p>Complete your transaction securely.</p>
+          </header>
+
+          <form id="payment-form">
+            <div class="input-group">
+              <label for="card-holder">Card Holder Name</label>
+              <input type="text" id="card-holder" placeholder="Hossam Hassan" required="" />
+            </div>
+
+            <div class="input-group">
+              <label for="card-number">Card Number</label>
+              <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19" required="" />
+            </div>
+
+            <div class="form-row">
+              <div class="input-group">
+                <label for="card-expiry">Expiration Date</label>
+                <input type="text" id="card-expiry" placeholder="MM/YY" maxlength="5" required="" />
+              </div>
+              <div class="input-group">
+                <label for="card-cvv">CVV</label>
+                <input type="text" id="card-cvv" placeholder="123" maxlength="3" required="" />
+              </div>
+            </div>
+
+            <button type="submit" class="btn-primary">Pay Now</button>
+          </form>
+        </section>
+      </section>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
